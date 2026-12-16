@@ -120,16 +120,15 @@
             "Jellyfin Gateway": [{"title": "Jellyfin for Users", "url": "http://jellyfin.media.vlan10"}, {"title": "Backup for Administrators", "url": "https://ournetworksolutions.github.io/media-gateway-81nsuq8hd/"}], 
             "Navidrome Gateway": [{"title": "Navidrome for Users", "url": "http://navidrome.media.vlan10"}, {"title": "Backup for Administrators", "url": "https://ournetworksolutions.github.io/music-gateway-ioe3890ww/"}],
             "Tailscale Admin Panel": [{"title": "Machines", "url": "https://login.tailscale.com/admin/machines"}, {"title": "DNS", "url": "https://login.tailscale.com/admin/dns"}, {"title": "Settings", "url": "https://login.tailscale.com/admin/settings/general"}],
-            "IDrive Backup": [{"title": "Home", "url": "https://www.idrive.com/idrive/home"}]
+            "IDrive Backup": [{"title": "Home", "url": "https://www.idrive.com/idrive/home"}],
+            "Windscribe VPN": [{"title": "Home", "url": "https://windscribe.com"}, {"title": "Overview", "url": "https://windscribe.com/myaccount"}, {"title": "Config Generator", "url": "https://windscribe.com/myaccount/config-generator"}]
         };
         
         let useIp = false; // Tracks if the switch is in IP mode
 
         const serverGroups = [
             { "id": "github", "api_ip": "", "api_dns": "" }, 
-            { "id": "main", "api_ip": "http://10.10.10.10:8081/key_for_authentication", "api_dns": "http://homer.dashboard.vlan10/key_for_authentication" }, 
-            { "id": "gia", "api_ip": "http://192.168.1.10:8081/key_for_authentication", "api_dns": "http://homer.dashboard.vlan20/key_for_authentication" }
-        ];
+            { "id": "main", "api_ip": "http://10.10.10.10:8081/key_for_authentication", "api_dns": "http://homer.dashboard.vlan10/key_for_authentication" }        ];
         
         function togMode() {
             useIp = !useIp; 
